@@ -92,7 +92,7 @@ function getDifficulty(){
  return {name:'veryhard',min:10,max:17,speed:4.15,spawnMs:145};
 }
 function startBattle(){
- stopBattle();battleActive=true;battleTime=30;battleLives=3;difficultyStage='';targetBones=0;nextBoneAt=0;
+ battleActive=true;battleTime=30;battleLives=3;difficultyStage='';targetBones=0;nextBoneAt=0;
  document.getElementById('timer').textContent=battleTime;document.getElementById('lifeDisplay').textContent='♥ '.repeat(battleLives).trim();
  const battle=document.getElementById('battle');const h=document.getElementById('heart');
  h.style.left=(battle.clientWidth/2-h.offsetWidth/2)+'px';h.style.top=(battle.clientHeight/2-h.offsetHeight/2)+'px';
